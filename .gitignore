@@ -1,0 +1,6 @@
+# Keep private raw chat provenance transcript strictly local
+source_transcript_AI_Training_S1_turns_601-986.md
+*.tmp
+*.bak
+_pdf_check/
+__pycache__/
